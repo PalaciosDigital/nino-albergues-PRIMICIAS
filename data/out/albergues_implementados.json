@@ -1,10 +1,10 @@
 {
- "generado": "2026-11-30T08:32:13.686Z",
+ "generado": "2026-12-01T02:18:16.200Z",
  "fuente": "SNGR · Visor Alístate Ecuador – Evento El Niño",
  "fuente_url": "https://script.google.com/macros/s/AKfycbz6HA9kKLeksqm49YYPD7i3A40mMK6JwmoDc50vaiv4myVTk0lFYswqnE4IbJXmr9Lm/exec",
  "procesamiento": "PRIMICIAS",
  "descripcion": "Alojamientos temporales implementados (abiertos) por la SNGR. desde: fecha de implementación. personas/familias: cifra de la SNGR. canton/parroquia: CNE 2025 (punto en polígono). La SNGR no publica si están llenos.",
- "total": 15,
+ "total": 16,
  "albergues": [
   {
    "id": "IMPLEMENTADO_4",
@@ -187,6 +187,20 @@
    "personas": 24,
    "familias": 6,
    "desde": "2026-10-16"
+  },
+  {
+   "id": "IMPLEMENTADO_29",
+   "nombre": "Parroquia Chaucha/Hogar Juvenil de Chaucha",
+   "tipo": "implementado",
+   "codpro": "01",
+   "codpar": "0845",
+   "canton": "CUENCA",
+   "parroquia": "CHAUCHA / ANGAS",
+   "lat": -2.913373,
+   "lon": -79.433582,
+   "personas": 42,
+   "familias": 10,
+   "desde": "2026-11-30"
   },
   {
    "id": "IMPLEMENTADO_30",
