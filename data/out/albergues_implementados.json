@@ -1,10 +1,10 @@
 {
- "generado": "2026-12-06T07:41:01.831Z",
+ "generado": "2026-12-07T08:22:41.258Z",
  "fuente": "SNGR · Visor Alístate Ecuador – Evento El Niño",
  "fuente_url": "https://script.google.com/macros/s/AKfycbz6HA9kKLeksqm49YYPD7i3A40mMK6JwmoDc50vaiv4myVTk0lFYswqnE4IbJXmr9Lm/exec",
  "procesamiento": "PRIMICIAS",
  "descripcion": "Alojamientos temporales implementados (abiertos) por la SNGR. desde: fecha de implementación. personas/familias: cifra de la SNGR. canton/parroquia: CNE 2025 (punto en polígono). La SNGR no publica si están llenos.",
- "total": 16,
+ "total": 15,
  "albergues": [
   {
    "id": "IMPLEMENTADO_4",
@@ -33,20 +33,6 @@
    "personas": 4,
    "familias": 11,
    "desde": "2026-11-11"
-  },
-  {
-   "id": "IMPLEMENTADO_6",
-   "nombre": "Unidad Educativa Margarita Cortes",
-   "tipo": "implementado",
-   "codpro": "08",
-   "codpar": "5210",
-   "canton": "ESMERALDAS",
-   "parroquia": "5 DE AGOSTO",
-   "lat": 0.958304,
-   "lon": -79.651297,
-   "personas": 458,
-   "familias": 114,
-   "desde": "2026-10-03"
   },
   {
    "id": "IMPLEMENTADO_9",
@@ -147,7 +133,7 @@
    "desde": "2026-09-25"
   },
   {
-   "id": "IMPLEMENTADO_24",
+   "id": "IMPLEMENTADO_25",
    "nombre": "CAMI PASCUALES-Calle 28 N-O y Palenque, Guayaquil, Ecuador",
    "tipo": "implementado",
    "codpro": "09",
@@ -161,7 +147,7 @@
    "desde": "2026-11-13"
   },
   {
-   "id": "IMPLEMENTADO_25",
+   "id": "IMPLEMENTADO_26",
    "nombre": "El Peñón frente al camal municipal",
    "tipo": "implementado",
    "codpro": "02",
@@ -175,7 +161,7 @@
    "desde": "2026-10-16"
   },
   {
-   "id": "IMPLEMENTADO_27",
+   "id": "IMPLEMENTADO_28",
    "nombre": "Barrio Valdivia; 18 de agosto y Virgilio Drouet",
    "tipo": "implementado",
    "codpro": "24",
@@ -189,7 +175,7 @@
    "desde": "2026-10-16"
   },
   {
-   "id": "IMPLEMENTADO_29",
+   "id": "IMPLEMENTADO_30",
    "nombre": "Parroquia Chaucha/Hogar Juvenil de Chaucha",
    "tipo": "implementado",
    "codpro": "01",
@@ -203,7 +189,7 @@
    "desde": "2026-11-30"
   },
   {
-   "id": "IMPLEMENTADO_30",
+   "id": "IMPLEMENTADO_31",
    "nombre": "Sector: Cdla. Jaime Roldos Calle 22 Este y 3ra y 4ta Norte",
    "tipo": "implementado",
    "codpro": "03",
@@ -217,7 +203,7 @@
    "desde": "2026-10-22"
   },
   {
-   "id": "IMPLEMENTADO_35",
+   "id": "IMPLEMENTADO_36",
    "nombre": "U. E. DR. JOSÉ RICARDO CHIRIBOGA VILLAGÓMEZ",
    "tipo": "implementado",
    "codpro": "17",
